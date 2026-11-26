@@ -1,6 +1,10 @@
 # Ante Kotarac portfolio
 
-The portfolio is a static site made with HTML, CSS, and a PNG signature. Open `src/index.html` in a browser to preview it. Edit `src/index.html` for content and `src/style.css` for styling.
+The portfolio is a static site made with HTML, CSS, and a PNG signature. Edit `src/index.html` for content and `src/style.css` for styling.
+
+## Local preview
+
+With Node.js and Python 3 installed, run `npm run dev` from the project root and open [http://127.0.0.1:8000](http://127.0.0.1:8000). Refresh the browser after saving changes. Press `Ctrl+C` in the terminal to stop the server.
 
 ## Formatting
 
