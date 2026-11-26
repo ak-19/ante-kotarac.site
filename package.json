@@ -1,0 +1,11 @@
+{
+  "name": "ante-kotarac-site",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,css}\"",
+    "format:check": "prettier --check \"**/*.{html,css}\""
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}
