@@ -19,7 +19,8 @@
       /></a>
       <nav aria-label="Main navigation">
         <a href="#work">Selected work</a><a href="#about">About</a
-        ><a href="#experience">Experience</a>
+        ><a href="#experience">Experience</a
+        ><a href="#hobbies">Side projects</a>
       </nav>
     </header>
     <main id="main">
@@ -73,18 +74,11 @@
       </div>
       <section class="section wrap" id="work">
         <div class="section-heading">
-          <div>
-            <span class="eyebrow">01 / SELECTED WORK</span>
-            <h2>Real systems.<br />Real responsibility.</h2>
-          </div>
-          <p>
-            A project from a career spent building, shipping and keeping
-            software running.
-          </p>
+          <h2>Selected work</h2>
         </div>
-        <article class="project">
-          <div class="project-visual cloud">
-            <div class="mock-label">ENTERPRISE SAAS / CLOUD ARCHITECTURE</div>
+        <article class="project" aria-labelledby="cloud-project">
+          <div class="project-visual cloud" aria-hidden="true">
+            <div class="mock-label">AZURE PLATFORM OVERVIEW</div>
             <div class="cloud-diagram">
               <div class="tenant">Tenant A</div>
               <div class="tenant">Tenant B</div>
@@ -98,22 +92,39 @@
               >MULTI-TENANT · SERVERLESS · CONNECTED</span
             >
           </div>
-          <h3>Connecting a multi-tenant world.</h3>
-          <p>
-            Built cloud services and data integrations for a multi-tenant SaaS
-            platform, contributing to scalability, distributed architecture and
-            reliable operations.
-          </p>
-          <div class="tags">
-            <span>Azure</span><span>TypeScript</span><span>Cosmos DB</span
-            ><span>MongoDB</span>
+          <div class="project-copy">
+            <h3 id="cloud-project">Multi-tenant SaaS on Azure</h3>
+            <p>
+              I built cloud services and data integrations for an enterprise
+              SaaS platform serving multiple tenants.
+            </p>
+            <dl class="project-details">
+              <div>
+                <dt>Cloud services</dt>
+                <dd>
+                  Developed TypeScript services in an architecture that used
+                  Azure Functions and microservices.
+                </dd>
+              </div>
+              <div>
+                <dt>Data and operations</dt>
+                <dd>
+                  Worked with Cosmos DB and MongoDB on data integrations and
+                  contributed to platform scalability and reliability.
+                </dd>
+              </div>
+            </dl>
+            <div class="tags">
+              <span>Azure</span><span>TypeScript</span><span>Cosmos DB</span
+              ><span>MongoDB</span>
+            </div>
           </div>
         </article>
       </section>
       <section class="about-section" id="about">
         <div class="wrap about-grid">
           <div>
-            <span class="eyebrow">02 / THE ENGINEER BEHIND THE CODE</span>
+            <span class="eyebrow">ABOUT</span>
             <h2>Curious by nature.<br />Practical by design.</h2>
             <div class="signature">Ante Kotarac <span>↗</span></div>
           </div>
@@ -123,11 +134,8 @@
               in software that earns its complexity.
             </p>
             <p>
-              I have over 20 years of experience across enterprise SaaS,
-              banking, tolling, collaboration and business applications. I enjoy
-              connecting the pieces: understanding the problem, making
-              architecture decisions, writing the code and owning what happens
-              in production.
+              I enjoy understanding the problem, making architecture decisions,
+              writing the code and owning what happens in production.
             </p>
             <p>
               I’ve led engineering teams while staying hands-on. I bring that
@@ -137,17 +145,21 @@
             </p>
             <div class="skills">
               <div>
-                <h3>Build</h3>
-                <p>
-                  TypeScript · Node.js · Java / Spring<br />React · Angular ·
-                  Vue · REST APIs
-                </p>
+                <h3>Backend & APIs</h3>
+                <p>TypeScript · Node.js · Java / Spring · REST APIs</p>
               </div>
               <div>
-                <h3>Ship & operate</h3>
+                <h3>Frontend</h3>
+                <p>React · Angular · Vue</p>
+              </div>
+              <div>
+                <h3>Data</h3>
+                <p>SQL · MongoDB · Cosmos DB</p>
+              </div>
+              <div>
+                <h3>Delivery & operations</h3>
                 <p>
-                  Azure · Docker · Kubernetes · CI/CD<br />SQL · MongoDB ·
-                  Testing · Observability
+                  Azure · Docker · Kubernetes · CI/CD · Testing · Observability
                 </p>
               </div>
             </div>
@@ -156,34 +168,47 @@
       </section>
       <section class="section wrap" id="experience">
         <div class="section-heading">
-          <div>
-            <span class="eyebrow">03 / EXPERIENCE</span>
-            <h2>A career of building.</h2>
-          </div>
+          <h2>Experience</h2>
+          <p>
+            Over 20 years across enterprise SaaS, banking, tolling,
+            collaboration products and business applications.
+          </p>
         </div>
-        <div class="career-summary">
-          <p class="large">
-            Over 20 years of experience building business applications,
-            enterprise SaaS and the systems that keep them running.
-          </p>
-          <p>
-            My experience spans full-stack development, cloud services, banking,
-            tolling and collaboration products. I’ve delivered
-            TypeScript/Node.js services and modern web applications and built
-            multi-tenant Azure platforms.
-          </p>
-          <p>
-            I’ve led engineering teams, shaped architecture and technical
-            specifications, mentored engineers and worked directly with
-            customers. Across roles, I’ve owned delivery from requirements and
-            API design through testing, deployment, monitoring and support.
-          </p>
-          <p class="education">
-            <strong>Education & development</strong><br />Computer Science
-            Engineer, University of Split. Continued learning in machine
-            learning, data structures and algorithms; Microsoft Certified
-            Professional.
-          </p>
+        <ul class="experience-grid">
+          <li>
+            <h3>Architecture & customer requirements</h3>
+            <p>
+              Worked directly with customers to understand requirements and
+              turned them into technical specifications, architecture decisions
+              and API designs.
+            </p>
+          </li>
+          <li>
+            <h3>Full-stack delivery</h3>
+            <p>
+              Built web applications, TypeScript and Node.js services, and
+              multi-tenant platforms on Azure. Took features through testing and
+              deployment.
+            </p>
+          </li>
+          <li>
+            <h3>Team leadership & production support</h3>
+            <p>
+              Led engineering teams while continuing to write code, review
+              changes and mentor engineers. Owned monitoring and support after
+              deployment.
+            </p>
+          </li>
+        </ul>
+        <div class="education">
+          <h3>Education & professional development</h3>
+          <ul>
+            <li>Computer Science Engineer, University of Split</li>
+            <li>Microsoft Certified Professional</li>
+            <li>
+              Further study in machine learning, data structures and algorithms
+            </li>
+          </ul>
         </div>
       </section>
       <section
@@ -192,23 +217,33 @@
         aria-labelledby="hobbies-title"
       >
         <div>
-          <span class="eyebrow">04 / HOBBY ACTIVITIES</span>
-          <h2 id="hobbies-title">Beyond the day job.</h2>
-          <p>Personal projects, experiments and coding challenges.</p>
+          <h2 id="hobbies-title">Side projects</h2>
+          <article class="side-project">
+            <h3>
+              <a href="https://github.com/ak-19/ts-design-patterns"
+                >Design patterns in TypeScript
+                <span aria-hidden="true">↗</span></a
+              >
+            </h3>
+            <p>
+              Code examples for creational, structural and behavioral design
+              patterns, organized by category in the repository.
+            </p>
+          </article>
         </div>
         <div class="hobby-links">
           <a
             href="https://github.com/ak-19"
             target="_blank"
             rel="noopener noreferrer"
-            ><span>GitHub <small>ak-19</small></span
+            ><span>More on GitHub <small>ak-19</small></span
             ><span aria-hidden="true">↗</span
             ><span class="sr-only"> (opens in a new tab)</span></a
           ><a
             href="https://leetcode.com/u/Ante_"
             target="_blank"
             rel="noopener noreferrer"
-            ><span>LeetCode <small>Ante_</small></span
+            ><span>Coding challenges <small>LeetCode</small></span
             ><span aria-hidden="true">↗</span
             ><span class="sr-only"> (opens in a new tab)</span></a
           >
