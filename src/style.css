@@ -351,13 +351,8 @@ h2 {
   background: transparent;
   border-style: dashed;
 }
-.project-meta {
-  display: flex;
-  justify-content: space-between;
-  font-size: 9px;
-  letter-spacing: 1px;
-  color: var(--muted);
-  margin: 23px 0 10px;
+.project h3 {
+  margin-top: 23px;
 }
 h3 {
   font-family: Manrope;
